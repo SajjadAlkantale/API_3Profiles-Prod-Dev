@@ -1,0 +1,13 @@
+server:
+    port: 8080
+
+app:
+    mode: dev
+
+
+spring:
+    datasource:
+        url: jdbc:mysql://localhost:3306/profiletest
+        username: root
+        password: password
+

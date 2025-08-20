@@ -1,0 +1,9 @@
+spring:
+    profiles:
+        active: prod
+
+info:
+    app:
+        name: ProfileTest
+        version: 1.0.0
+    
